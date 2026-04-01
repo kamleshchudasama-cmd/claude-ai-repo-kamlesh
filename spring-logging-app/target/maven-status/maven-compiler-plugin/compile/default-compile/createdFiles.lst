@@ -1,5 +1,5 @@
-com\example\logging\exception\GlobalExceptionHandler.class
 com\example\logging\controller\LogExportController$1ExportResult.class
 com\example\logging\service\LogExportService.class
 com\example\logging\exception\ResourceNotFoundException.class
+com\example\logging\exception\GlobalExceptionHandler.class
 com\example\logging\controller\LogExportController.class

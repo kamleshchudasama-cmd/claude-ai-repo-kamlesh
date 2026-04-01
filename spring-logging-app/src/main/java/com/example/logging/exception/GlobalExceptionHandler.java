@@ -16,6 +16,12 @@ import java.util.Map;
 @RestControllerAdvice
 public class GlobalExceptionHandler {
 
+    // 401 — JWT absent, expired, invalid signature, or disallowed domain
+    @ExceptionHandler(AuthenticationFailureException.class)
+    public ResponseEntity<Map<String, Object>> handleAuthFailure(AuthenticationFailureException ex) {
+        return buildResponse(HttpStatus.UNAUTHORIZED, ex.getMessage());
+    }
+
     // 404 — resource not found
     @ExceptionHandler(ResourceNotFoundException.class)
     public ResponseEntity<Map<String, Object>> handleNotFound(ResourceNotFoundException ex) {

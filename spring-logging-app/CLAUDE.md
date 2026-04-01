@@ -29,3 +29,13 @@ See `docs/specs/` — always check for an existing spec before implementing a fe
 - Catch `Exception` directly — use specific exception types
 - Apply `@Transactional` on private methods
 - Hardcode environment config — use `application.properties` / environment variables
+
+The following skills are available for this project:
+
+- **java-review** — `.claude/skills/java-review.md`
+  Review a Java file for issues with severity and fix suggestions.
+  Usage: `run java-review with file=<filename> java_version=<version>`
+
+- **test-gen** — `.claude/skills/test-gen.md`
+  Generate JUnit 5 + Mockito test cases for a given method.
+  Usage: `run generate-tests with file=<filename> method=<methodname>
