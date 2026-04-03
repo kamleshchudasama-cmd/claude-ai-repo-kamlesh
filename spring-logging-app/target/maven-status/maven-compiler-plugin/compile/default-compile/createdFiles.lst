@@ -1,5 +1,14 @@
+com\example\logging\SpringLoggingApplication.class
 com\example\logging\controller\LogExportController$1ExportResult.class
 com\example\logging\service\LogExportService.class
 com\example\logging\exception\ResourceNotFoundException.class
+com\example\logging\entity\LogEntry.class
 com\example\logging\exception\GlobalExceptionHandler.class
+com\example\logging\controller\LogEntryController.class
+com\example\logging\repository\LogEntryRepository.class
+com\example\logging\adapter\in\http\AuthenticationFilter.class
+com\example\logging\exception\AuthenticationFailureException.class
+com\example\logging\service\LogEntryService.class
+com\example\logging\domain\auth\JwtValidatorImpl.class
 com\example\logging\controller\LogExportController.class
+com\example\logging\domain\auth\JwtValidator.class

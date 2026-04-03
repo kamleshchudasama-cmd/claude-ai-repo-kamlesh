@@ -1,1 +1,5 @@
+com\example\logging\adapter\in\http\AuthenticationFilterTest.class
+com\example\logging\service\LogEntryServicePartialUpdateTest$LogEntryFixture.class
 com\example\logging\SpringLoggingApplicationTests.class
+com\example\logging\service\LogEntryServicePartialUpdateTest.class
+com\example\logging\domain\auth\JwtValidatorImplTest.class

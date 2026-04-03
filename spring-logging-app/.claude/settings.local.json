@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(JAVA_HOME=\"/c/JDK/jdk-21.0.7\" \"/c/Program Files/JetBrains/IntelliJ IDEA Community Edition 2024.3.1/plugins/maven/lib/maven3/bin/mvn\" test -Dtest=\"JwtValidatorImplTest,AuthenticationFilterTest\")",
+      "Bash(mvn versions:display-dependency-updates versions:display-plugin-updates -q)",
+      "Bash(mvn versions:display-dependency-updates)",
+      "Bash(mvn versions:display-plugin-updates)",
+      "Bash(java -version)",
+      "Bash(mvn -version)",
+      "Bash(JAVA_HOME=\"C:\\\\JDK\\\\jdk-21.0.7\" mvn clean test)"
+    ]
+  }
+}

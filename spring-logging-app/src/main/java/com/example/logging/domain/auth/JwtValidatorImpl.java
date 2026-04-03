@@ -78,6 +78,10 @@ public class JwtValidatorImpl implements JwtValidator {
             // BR-01 / BR-04: malformed token or invalid signature
             throw new AuthenticationFailureException(
                     "AUTHENTICATION_FAILURE: invalid JWT token", ex);
+        } catch (IllegalArgumentException ex) {
+            // BR-01: JJWT raises IllegalArgumentException for null/empty input
+            throw new AuthenticationFailureException(
+                    "AUTHENTICATION_FAILURE: JWT token must not be null or empty", ex);
         }
     }
 }
