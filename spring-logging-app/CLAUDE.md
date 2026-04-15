@@ -7,20 +7,6 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 ## Stack
 Java 21, Spring Boot 3.2, Spring Data JPA, JJWT 0.12
 
-## Build & Test
-```bash
-# All unit tests
-mvn test
-
-# Single test class
-mvn test -Dtest=LogEntryServicePartialUpdateTest
-
-# Single test method
-mvn test -Dtest=LogEntryServicePartialUpdateTest#methodName
-
-# Integration tests
-mvn verify -P integration
-```
 
 App runs on port **8089**.
 
@@ -42,18 +28,13 @@ Partially hexagonal. The auth subdomain follows the pattern strictly; the rest u
 
 New features should follow the hexagonal pattern (domain port → adapter), not the flat pattern.
 
-## Environment Variables
-```
-JWT_SECRET          # JWT signing secret (required in prod; dev fallback exists)
-JWT_ALLOWED_DOMAIN  # Email domain allowed to authenticate (default: jeavio)
-```
-
 Database defaults to `localhost:5432/test` (schema `test`, user `postgres`). Override via standard Spring datasource properties.
 
 ## Rules
 - Constructor injection only — no field or setter injection
 - No Lombok
 - All monetary values as `BigDecimal`, never `double` or `float`
+- always use Objects.nonNull or Objects.isNull when checking for null values
 - All DB schema changes via Flyway migrations in `src/main/resources/db/migration/` — do **not** rely on `ddl-auto=update` for production changes
 
 ## Skills

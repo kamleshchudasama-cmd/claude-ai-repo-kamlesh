@@ -3,11 +3,13 @@ package com.example.logging.service;
 import com.example.logging.entity.LogEntry;
 import com.example.logging.exception.ResourceNotFoundException;
 import com.example.logging.repository.LogEntryRepository;
+import org.springframework.lang.NonNull;
 import org.springframework.stereotype.Service;
 
 import java.time.LocalDateTime;
 import java.util.List;
 import java.util.Map;
+import java.util.Objects;
 import java.util.stream.Collectors;
 
 @Service
@@ -19,7 +21,7 @@ public class LogEntryService {
         this.repository = repository;
     }
 
-    public LogEntry save(LogEntry logEntry) {
+    public LogEntry save(@NonNull LogEntry logEntry) {
         return repository.save(logEntry);
     }
 
@@ -67,9 +69,9 @@ public class LogEntryService {
 
     public LogEntry partialUpdateById(Long id, LogEntry updates) {
         LogEntry existing = findById(id);
-        if (updates.getLevel() != null) existing.setLevel(updates.getLevel());
-        if (updates.getMessage() != null) existing.setMessage(updates.getMessage());
-        if (updates.getSource() != null) existing.setSource(updates.getSource());
+        if (Objects.nonNull(updates.getLevel())) existing.setLevel(updates.getLevel());
+        if (Objects.nonNull(updates.getMessage())) existing.setMessage(updates.getMessage());
+        if (Objects.nonNull(updates.getSource())) existing.setSource(updates.getSource());
         return repository.save(existing);
     }
 

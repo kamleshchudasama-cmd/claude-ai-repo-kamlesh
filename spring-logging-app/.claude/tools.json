@@ -1,0 +1,21 @@
+{
+  "tools": [
+    {
+      "name": "run-maven-tests",
+      "description": "Runs all Maven tests in the Java project using 'mvn test'. Use this to execute the full test suite and verify nothing is broken. and list down the all test cases with name and pass/fail status",
+      "type": "bash",
+      "slash_command": "/run-maven-tests",
+      "command_file": ".claude/commands/run-maven-tests.md",
+      "note": "tools.json is not loaded by Claude Code natively. Invoke this tool via /run-maven-tests slash command."
+    },
+{
+      "name": "check-code-coverage",
+      "description": "check the code coverage for each service file and provide result in percentages of each service file code coverage",
+      "type": "bash",
+      "slash_command": "/check-code-coverage",
+      "command_file": ".claude/commands/check-code-coverage.md",
+      "note": "tools.json is not loaded by Claude Code natively. Invoke this tool via /check-code-coverage slash command."
+    }
+  ]
+}
+

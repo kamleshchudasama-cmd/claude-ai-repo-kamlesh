@@ -1,4 +1,4 @@
 -------------------------------------------------------------------------------
 Test set: com.example.logging.SpringLoggingApplicationTests
 -------------------------------------------------------------------------------
-Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 7.413 s -- in com.example.logging.SpringLoggingApplicationTests
+Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 17.40 s -- in com.example.logging.SpringLoggingApplicationTests
